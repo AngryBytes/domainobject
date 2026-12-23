@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.2
+
+- Added support for PHP `8.6`.
+
 ## 4.0.1
 
 - Added support for PHP `8.5`.
